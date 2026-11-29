@@ -1,0 +1,33 @@
+# Rust / Tauri backend
+src-tauri/target/
+src-tauri/gen/
+src-tauri/WixTools/
+target/
+
+# Frontend
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Tauri
+*.app
+*.dmg
+*.msi
+*.deb
+*.AppImage
+
+# Secrets: API keys for the AI translation (NEVER commit these)
+.env
+.env.*
+!.env.example
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
