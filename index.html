@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="/src/styles.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ncode — NEXA 翻訳</title>
+    <script type="module" src="/src/main.ts" defer></script>
+  </head>
+
+  <body>
+    <header>
+      <h1>Ncode</h1>
+      <p class="subtitle">NEXA と他の言語を、ローカルAIで翻訳する</p>
+      <div class="status" id="ollama-status">
+        <span class="dot" id="ollama-dot"></span>
+        <span id="ollama-text">Ollama の状態を確認中…</span>
+      </div>
+    </header>
+
+    <section class="controls">
+      <label>
+        翻訳元
+        <select id="from-lang"></select>
+      </label>
+      <button id="swap-btn" title="方向を入れ替える" type="button">⇄</button>
+      <label>
+        翻訳先
+        <select id="to-lang"></select>
+      </label>
+      <button id="translate-btn" type="button">翻訳する</button>
+    </section>
+
+    <section class="settings">
+      <label>
+        Ollama URL
+        <input id="ollama-url" value="http://localhost:11434" spellcheck="false" />
+      </label>
+      <label>
+        モデル
+        <input id="model" value="qwen2.5-coder:7b" spellcheck="false" />
+      </label>
+      <span class="hint">Ollama が起動していて、モデルが pull されている必要があります（例：<code>ollama pull qwen2.5-coder:7b</code>）</span>
+    </section>
+
+    <main class="panes">
+      <div class="pane">
+        <div class="pane-head">
+          <span id="from-label">NEXA</span>
+          <button id="sample-btn" type="button">サンプルを入れる</button>
+        </div>
+        <textarea id="source-code" spellcheck="false"></textarea>
+      </div>
+      <div class="pane">
+        <div class="pane-head">
+          <span id="to-label">Python</span>
+          <button id="copy-btn" type="button">コピー</button>
+        </div>
+        <textarea id="target-code" readonly spellcheck="false" placeholder="翻訳結果がここに出ます"></textarea>
+      </div>
+    </main>
+
+    <p class="message" id="message"></p>
+  </body>
+</html>

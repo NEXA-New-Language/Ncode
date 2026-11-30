@@ -1,3 +1,12 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
 # Rust / Tauri backend
 src-tauri/target/
 src-tauri/gen/
@@ -27,7 +36,12 @@ dist-ssr/
 Thumbs.db
 
 # Editor files
-.vscode/
-.idea/
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
 *.swp
-*.swo
