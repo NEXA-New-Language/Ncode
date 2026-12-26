@@ -24,7 +24,7 @@ RULES
 - Overloading: several actions may share one name, told apart by inferred parameter types.
 - Arrays: `[1, 2, 3]`, `a[i]` reads, `a[i] = v` writes, `len(a)` returns the length. Indexing is bounds-checked. Empty literals are rejected.
 - Structs: `struct Point { x: Int, y: Int }`, literal `Point { x: 10, y: 20 }`, field access `p.x`, nested `player.pos.x`. Field types: Int, Float, String, Bool, or another struct.
-- Import: `import "utils.nexa"` (file, relative) or `import mylib` (package from nexa.toml).
+- Import: `import "utils.nexa"` (file, relative) or `import mylib` (package from ilico.toml).
 - Builtins: print(value), assert(condition), len(x). print, assert, len are reserved names.
 - There is NO: semicolons, type annotations, ++, --, +=, ternary ?:, for loop, break, continue, switch, exceptions. Use `i = i + 1`, not `i++`.
 
